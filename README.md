@@ -4,7 +4,7 @@ DiskManagement is a disk analyzer and cleaner for macOS, Windows and Linux. It s
 
 **[Download the latest release](https://github.com/fuadbakhshiyev/DiskManagement-releases/releases/latest)**
 
-> **These are unsigned test builds** (0.0.2 for Windows and Linux, 0.0.1 for macOS). They are meant for testers. macOS and Windows will warn you before the first launch; the steps below show how to get past the warning. Only send small, throwaway test files to the Trash or Recycle Bin, and do not use **Delete permanently** or **Empty Trash** in these builds.
+> **These are unsigned test builds** (0.0.2). They are meant for testers. macOS and Windows will warn you before the first launch; the steps below show how to get past the warning. Only send small, throwaway test files to the Trash or Recycle Bin, and do not use **Delete permanently** or **Empty Trash** in these builds.
 >
 > **Windows:** if you have 0.0.1, update to 0.0.2 before you use the Basket. 0.0.1 could permanently delete files that don't fit in the Recycle Bin.
 
@@ -12,7 +12,7 @@ DiskManagement is a disk analyzer and cleaner for macOS, Windows and Linux. It s
 
 | Your system | File |
 |---|---|
-| macOS 26 or later (Apple Silicon and Intel, universal) | [`DiskManagement-0.0.1-mac.dmg`](https://github.com/fuadbakhshiyev/DiskManagement-releases/releases/download/v0.0.1/DiskManagement-0.0.1-mac.dmg) |
+| macOS 26 or later (Apple Silicon and Intel, universal) | [`DiskManagement-0.0.2-mac.dmg`](https://github.com/fuadbakhshiyev/DiskManagement-releases/releases/download/v0.0.2/DiskManagement-0.0.2-mac.dmg) |
 | Windows 10/11 x64 (recommended) | `DiskManagement-0.0.2-windows-x64-setup.exe` |
 | Windows 10/11 x64 (alternative) | `DiskManagement-0.0.2-windows-x64.msi` |
 | Linux x86_64, any distribution (portable) | `DiskManagement-0.0.2-linux-x86_64.AppImage` |
